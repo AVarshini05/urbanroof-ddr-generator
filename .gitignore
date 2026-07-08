@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+uploads/*
+outputs/*
+extracted_images/*
+tmp/
+!uploads/.gitkeep
+!outputs/.gitkeep
+!extracted_images/.gitkeep
+!sample_reports/.gitkeep
+
